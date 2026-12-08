@@ -1,4 +1,4 @@
-// 1. Змінні кольорів (п. 3.6)
+
 $primary-color: #252775;
 $secondary-color: #0076A8;
 $accent-color: #00A1E4;
@@ -8,7 +8,6 @@ $muted-color: #757575;
 $bg-color: #ffffff;
 $card-bg: #f6f6f6;
 
-// 2. Змінні розмірів шрифтів (п. 3.7, 1rem = 10px)
 $font-size-date: 1.3rem;
 $font-size-base: 1.6rem;
 $font-size-card-title: 1.8rem;
@@ -17,7 +16,6 @@ $font-size-h2-news-sm: 2.2rem;
 $font-size-h2-md: 2.4rem;
 $font-size-h2-lg: 2.8rem;
 
-// 3. Мапа брейкпоінтів і міксина (п. 3.9)
 $breakpoints: (
     mobile: 576px,
     tablet: 768px,
@@ -32,7 +30,6 @@ $breakpoints: (
     }
 }
 
-// Базові налаштування
 * {
     margin: 0;
     padding: 0;
@@ -83,9 +80,6 @@ a {
     }
 }
 
-// =========================================
-// 1. HEADER#events_container (Flexbox + вкладеність)
-// =========================================
 #events_container {
     background: $primary-color;
     padding: 3rem 0;
@@ -198,9 +192,6 @@ a {
     }
 }
 
-// =========================================
-// 2. MAIN-CONTAINER: Новини університету (Grid + вкладеність)
-// =========================================
 .main-container {
     padding: 10px 15px 60px;
 

@@ -4,7 +4,6 @@
     box-sizing: border-box;
 }
 
-/* Базовий масштаб як на lpnu.ua: 1rem = 10px */
 html {
     font-size: 62.5%;
 }
@@ -49,9 +48,6 @@ a:active {
     }
 }
 
-/* =========================================
-   1. HEADER#events_container (Flexbox)
-   ========================================= */
 #events_container {
     background: #252775;
     padding: 3rem 0;
@@ -138,9 +134,6 @@ a:active {
     background: #f6f6f6;
 }
 
-/* =========================================
-   2. MAIN-CONTAINER: Новини університету (Grid)
-   ========================================= */
 .main-container {
     padding: 10px 15px 60px;
 }
@@ -225,12 +218,6 @@ a:active {
     margin: 15px 0 0 0;
     padding: 0 15px 15px 15px;
 }
-
-/* =========================================
-   3. МЕДІА-ЗАПИТИ (3 брейкпоінти з п. 3.7)
-   ========================================= */
-
-/* Mobile: до 767px — 1 колонка */
 @media (max-width: 767px) {
     .event-card {
         flex: 0 0 100%;
@@ -241,7 +228,6 @@ a:active {
     }
 }
 
-/* Tablet: 768px – 1023px — 2 колонки */
 @media (min-width: 768px) and (max-width: 1023px) {
     #events_container h2 {
         margin: 15px 0 30px 0;
@@ -261,7 +247,6 @@ a:active {
     }
 }
 
-/* Desktop: 1024px і більше */
 @media (min-width: 1024px) {
     #events_container h2,
     .main-container h2 {
